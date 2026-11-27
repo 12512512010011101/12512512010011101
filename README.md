@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td valign="top" align="center">
-<img src="https://media1.tenor.com/m/7KrxX20Zy9cAAAAd/rudeus-greyrat-mushoku-tensei.gif" width="250">
+<img src="https://media1.tenor.com/m/7KrxX20Zy9cAAAAd/rudeus-greyrat-mushoku-tensei.gif" width="100">
 </td>
 <td valign="top" align="center">
 <img src="https://streak-stats.demolab.com?user=12512512010011101&theme=whatsapp-dark&border_radius=5">
